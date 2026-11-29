@@ -6,6 +6,10 @@
 - **Nature of the source:** a T2 wire report (Al Jazeera staff and AFP, 2026-11-29). It joins two stories: the Pakistani deployment, which rests on an ISPR statement, and the Saudi coalition strike on Ras Isa, which rests on coalition and Houthi statements.
 - **ISPR primary: NOT RETRIEVED.** ispr.gov.pk returned **HTTP 403** on the home page, `press-release.php` and `press-release-archive.php`. The host appears to refuse automated fetches. The statement was read as quoted by The Express Tribune and Geo News (both 2026-11-29, fetched, HTTP 200). Treated as **T2 relays of a T1 statement → ISPR T1 PENDING.**
 - **Standing rule:** PERSONAL-DATA-EXCLUSION-01.
+- **Amended 2026-11-29** at author instruction ("apply the four proposed annotations"; route "Queue for next cut"). All four annotations in §4 are APPLIED, and their text is in §6.
+  - Annotations 1–2 change STIR-05. This entry was filed to the Drive queue folder as a **STIR instruction for v1.34** under PG1.3 (d), and **STIR v1.33 itself was not edited.** The next STIR cut applies them with its §1.3 scan.
+  - Annotations 3–4 take effect in this entry.
+  - **No limb, threshold, composite or score changed.**
 
 ## 1. The ISPR statement, as relayed
 
@@ -72,11 +76,11 @@ The send-off was held **Saturday 2026-11-28**; ISPR issued its statement on **Su
 ## 4. Disposition
 
 - **No state change.** EW-CORRIDOR unchanged (still STALE, re-check with the author). PS1-A2 counts unchanged. MACRO-TRANSMISSION-01 v0.3 QUIET / ZERO WEIGHT. Financing_Availability 8 HELD (BORDERLINE; 8→7 still flagged). Composite SUSPENDED; all other scores unchanged.
-- **Proposed annotations (author; not applied):**
-  1. **EW-CORRIDOR re-check input:** add the 11-29 Houthi threat against "Jeddah and all … Saudi ports along the Red Sea coast", the evacuation call to port workers and shipping, and the 11-26 Jazan hit to the evidence for the open re-check. Note that Yanbu is inside the stated target set but not named.
-  2. **Observable (no limb):** the first Houthi strike on, or shipping halt at, a Saudi Red Sea export port (Yanbu, Jeddah, Rabigh, or Jazan again) → flag for the author on the same day. A confirmed hit at Yanbu should be read as a strike on the Hormuz bypass, not as one more Houthi incident.
-  3. **Context line for the Makkah pact:** record that the first visible use of the pact is a defensive, in-kingdom deployment. Pakistan's 11-29 statement names no adversary. Escalation would show as a change in that wording, or as Turkish forces arriving.
-  4. **T1 chase list:** ISPR release text (ispr.gov.pk refuses this container with 403); the coalition statement via SPA; the Saree statement; the Makkah pact text.
+- **Proposed annotations (author):** all four **APPLIED 2026-11-29**; text in §6.
+  1. **[APPLIED 2026-11-29 → STIR-05 instruction for v1.34, §6.1]** **EW-CORRIDOR re-check input:** add the 11-29 Houthi threat against "Jeddah and all … Saudi ports along the Red Sea coast", the evacuation call to port workers and shipping, and the 11-26 Jazan hit to the evidence for the open re-check. Note that Yanbu is inside the stated target set but not named.
+  2. **[APPLIED 2026-11-29 → STIR-05 instruction for v1.34, §6.2]** **Observable (no limb):** the first Houthi strike on, or shipping halt at, a Saudi Red Sea export port (Yanbu, Jeddah, Rabigh, or Jazan again) → flag for the author on the same day. A confirmed hit at Yanbu should be read as a strike on the Hormuz bypass, not as one more Houthi incident.
+  3. **[APPLIED 2026-11-29 → §6.3]** **Context line for the Makkah pact:** record that the first visible use of the pact is a defensive, in-kingdom deployment. Pakistan's 11-29 statement names no adversary. Escalation would show as a change in that wording, or as Turkish forces arriving.
+  4. **[APPLIED 2026-11-29 → §6.4]** **T1 chase list:** ISPR release text (ispr.gov.pk refuses this container with 403); the coalition statement via SPA; the Saree statement; the Makkah pact text.
 - **Reliability note:** Al Jazeera/AFP is T2 and was accurate on the statement. Its troop number and its Houthi framing go beyond the primary, so carry them as the outlet's, not ISPR's.
 - **DECISION: MONITOR ONLY / NO TRADE.**
 
@@ -89,3 +93,51 @@ The send-off was held **Saturday 2026-11-28**; ISPR issued its statement on **Su
 - Ras Isa and Houthi threats (search results, not fetched): [CNBC, 2026-11-29](https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html); [RTÉ, 2026-11-29](https://rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen); [Jerusalem Post](http://www.jpost.com/middle-east/article-916452); [Arab News](https://arabnews.com/saudi-arabia/coalition-urges-civilians-to-evacuate-ras-isa-port-amid-operations-against-houthi-facilities-3014428); [Yeni Şafak](https://en.yenisafak.com/world/saudi-led-coalition-says-it-is-carrying-out-military-response-to-houthis-3726131); [Archynewsy (BBC/ACLED count)](https://www.archynewsy.com/houthi-media-saudi-coalition-urges-ras-isa-evacuation-houthis-threaten-jeddah-port/).
 - Drive (read this session): AI Thesis Report — INTERNAL — 2026-11-28; Intake — 2026-11-28 — Run 2 (no Pakistan or Ras Isa item; window ended 2026-11-29T03:06:40Z); Energy War — Master Thesis and Operating Charter; Energy War — Chokepoint and Portfolio Rules.
 - Prior ledger: LE-2026-11-09-MACROWATCH (v0.3), LE-2026-11-10-FOOLMACRO, LE-2026-11-09-KRUGMAN.
+
+## 6. Applied annotations (2026-11-29)
+
+**STIR instruction (PG1.3 (d)).** §6.1 and §6.2 instruct a STIR change, to be applied by **STIR v1.34** (the next cut after v1.33, 2026-11-17). Both go in the STIR-05 (EW-CORRIDOR) row. Neither is a check of record:
+- they are T2 news on threats, not a reading of the C2 source of record (Aramco / SPA + Yanbu loadings);
+- they do not change Last checked, the STALE status, or the composite (3/3 IMPAIRED carried, not re-graded).
+
+STIR v1.33 itself was not edited: a cut applying only this change would leave the other filings since 11-17 unapplied (F.8).
+
+### 6.1 STIR-05 — Last observation, C2/C3 evidence line
+
+Prepend to the Last observation column:
+
+> **v1.34 evidence note 11-29 (LE-2026-11-29-PAKSAUDI §3, T2; not a check of record):**
+> - **C2 / C3 threat:** Houthi military spokesman Yahya Saree said "the port of Jeddah and all enemy Saudi ports along the Red Sea coast" will be targeted in response to the coalition's Ras Isa strikes. Port workers were told to evacuate and shipping companies to remove vessels (CNBC, RTÉ, JPost, 11-29).
+> - **Yanbu not named** in any report found, but inside the stated target set.
+> - Prior hits: Jazan, 11-26 (T2); East-West pipeline near Medina, 11-09 (SPA, T2; operations unaffected).
+> - Houthi ballistic missile toward Riyadh intercepted (coalition, 11-29, T2).
+> - **For the open EW-CORRIDOR re-check** (AI Thesis Report 2026-11-28, open action 7). Composite not re-graded.
+
+### 6.2 STIR-05 — C2 alert line (observable, no limb)
+
+Append to the Item or State column (STIR v1.34's choice of column):
+
+> **C2 alert (v1.34, LE-2026-11-29-PAKSAUDI; observable, no limb, alert-only):**
+> - Flag the author **the same day** on the first confirmed Houthi strike on, or shipping halt at, a Saudi Red Sea export port: **Yanbu, Jeddah, Rabigh**, or Jazan again.
+> - A confirmed hit at **Yanbu** is read as a strike on the Hormuz bypass (C2), not as one more Houthi incident.
+> - Sources: SPA / Saudi Energy Ministry (T1); UKMTO / JMIC; Aramco; TankerTrackers / Kpler Yanbu loadings as corroborator (C2 source of record unchanged).
+> - It changes no composite, limb or score by itself.
+
+### 6.3 Makkah pact context line
+
+**MAKKAH-PACT context (no record, zero weight):**
+- The first visible use of the Makkah collective-defence pact (Pakistan, Saudi Arabia, Türkiye; signed 7 August per a T3 relay) is a **defensive, in-kingdom deployment.** Pakistan's 11-29 ISPR statement names no adversary ("emerging security concerns") and keeps the troops "within Saudi territory".
+- **Read an escalation as either:**
+  - (a) a change in that wording: an adversary named, or operations outside Saudi territory; or
+  - (b) Turkish forces arriving in the kingdom.
+- Neither is met as of 11-29.
+- The pact's name varies by outlet: "Mecca Joint Declaration" (Al Jazeera), "Makkah Agreement for Joint Defence (MJDA)" (Tribune), "Makkah Defence Alliance" (Geo). Use **"Makkah pact"** until the text is retrieved.
+
+### 6.4 T1 chase list (carry to the next Intake Run 2 and Energy War session)
+
+| # | Primary | Why | Status 11-29 |
+|---|---|---|---|
+| 1 | ISPR release, 2026-11-29 (Pakistan Army troops to KSA) | Replace the Tribune and Geo relays; confirm the wording and whether a number is given | **ispr.gov.pk HTTP 403** from the cloud container. Try another session or a manual paste |
+| 2 | Saudi-led coalition statement on Ras Isa (SPA) | Confirm the strike, not just the "military response" | Not retrieved |
+| 3 | Houthi statement (Yahya Saree, 11-29), naming the ports | Confirm the target list (is Yanbu named?) | Relays only |
+| 4 | Makkah pact text (signed 7 August) | Confirm the collective-defence clause and the official name | Not retrieved |
