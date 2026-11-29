@@ -10,6 +10,7 @@
   - Annotations 1–2 change STIR-05. This entry was filed to the Drive queue folder as a **STIR instruction for v1.34** under PG1.3 (d), and **STIR v1.33 itself was not edited.** The next STIR cut applies them with its §1.3 scan.
   - Annotations 3–4 take effect in this entry.
   - **No limb, threshold, composite or score changed.**
+- **Update 2026-11-29:** §6.1 and §6.2 **APPLIED in STIR v1.34** (Drive 1S-yR9ce1NE-_K3A4w02hvMQQrJKn6q1C), cut at author instruction ("Cut STIR v1.34 now"). v1.33 archived (1-SC1kgQdOaAtq-rCign4kwsFNntJ20XK).
 
 ## 1. The ISPR statement, as relayed
 
