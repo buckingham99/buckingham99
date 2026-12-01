@@ -110,4 +110,4 @@ Ranking rule: an item scores high only if a pre-registered control or a stated s
   - D2: a signed Nvidia–Nscale guarantee triggers an author review of Quality 5→4. It does not move the score automatically.
   - D4: the CDS series of record is S&P Global closing prints.
 - All three were re-affirmed unchanged in DR-2026-12-01-NAVCHK D3–D5.
-- §6.9 (11_Report_State shows Financing_Availability 9) is still open.
+- §6.9 was closed by the same LE-2026-11-01-RULES update. The current score block in 11_Report_State reads "Financing_Availability: 8; was 9 … state record corrected 2026-11-01" (checked 2026-12-01). The 9s left in the document are in older dated entries, not the current state.
