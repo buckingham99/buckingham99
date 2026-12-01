@@ -101,3 +101,13 @@ Ranking rule: an item scores high only if a pre-registered control or a stated s
 - Rule text: AI Thesis Report 2026-10-18 (1NFc6WErwXh6HNd-UyczdznXZrf7ncrzLSgZbz8PQbEw) and 2026-10-26 (1CHt-rWBXMDnlq_9k_tabkUHtsTU8Qo3gELl-_EKUiaA); 11_Report_State; Event Ledger (11-01 entries are research and migration records only; no credit events).
 - CRWV CDS: Benzinga / S&P Global Market Intelligence (2026-10-26, 10-27); Morningstar (2026-10-28); United Daily News (2026-10-27); Global Economic (2026-11-01). Via [Bigdata.com](https://bigdata.com).
 - Drive: AI Thesis Report 10-31 and 11-01; LE-2026-10-27-06; LE-2026-10-28-05; LE-2026-10-31-01; DR-2026-10-31-ANTLAB; TW-VF-GUARANTEE-01 v2.1; HY-CREDIT-01 v0.3.
+
+## 9. Status note (2026-12-01)
+
+- §6.1–6.5 were approved on 2026-11-02 in DR-2026-11-02-DANGLE §2 (Drive).
+- §6.6, §6.7 and §6.8 were decided on 2026-11-01 in LE-2026-11-01-RULES (Drive):
+  - D1: Nscale "materially downsized" means withdrawn, offering size cut, or priced below $22.5B.
+  - D2: a signed Nvidia–Nscale guarantee triggers an author review of Quality 5→4. It does not move the score automatically.
+  - D4: the CDS series of record is S&P Global closing prints.
+- All three were re-affirmed unchanged in DR-2026-12-01-NAVCHK D3–D5.
+- §6.9 (11_Report_State shows Financing_Availability 9) is still open.
