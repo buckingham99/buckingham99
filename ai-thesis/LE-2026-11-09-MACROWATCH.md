@@ -58,19 +58,21 @@ Both are noted on every limb read. Neither changes the status ladder.
   - **Policy-direction note (added v0.2, LE-2026-11-10-FOOLMACRO annotation 1):** last FOMC move was **+25bp to 3.75–4.00% on 2026-09-17** (DFEDTARU); headline CPI **4.02% y/y (Sep-26)** (CPIAUCSL). An AI bust now would meet a Fed tightening against an energy-led inflation shock, so the usable room is less than the 3.9pp level implies. Refresh the CPI figure after each CPI release (Oct-26 CPI out 2026-11-10).
 - **DECISION: MONITOR ONLY / NO TRADE.**
 
-## 7. Read schedule (added 2026-11-09)
+## 7. Read schedule (added 2026-11-09; superseded 2026-12-01)
 
-Release dates come from the FRED release calendar (`release/dates`: release_id 50 Employment Situation, 52 Z.1, 53 GDP), checked 2026-11-09. Each read is a one-shot scheduled task that comes back into the logging chat session. Times are ET and are set after FRED's usual update lag. Each read logs `LE-<date>-<limb>READ.md` and pushes it; no PR unless the author asks.
+**Current route (DR-2026-12-01-GAPS D4b):** one standing release-driven task, **"MACRO-TRANSMISSION-01 release-driven reads (M1/M2/M3) to Drive"** (trig_01PSewTDktMHugmDWxZudszD), runs weekdays at 11:23 Phoenix. Each run checks FRED for a new GDP vintage (M1), jobs month (M2) or Z.1 quarter (M3). When one has landed, the task files one ledger entry per limb read in the Drive queue folder 03_Buildout_Monitor, which holds the record copy. Git copies arrive only through the mirror (e.g. LE-2026-12-04-02, the Nov-26 M2 read). The task also covers the reads that were never scheduled (M2 Dec-26 jobs, M3 Z.1 Q4-26). Thresholds, ladder and zero weight are unchanged.
 
-| Date (ET) | Limb | Release | Scheduled task ID | Notes |
+**Retired one-shot reads (Git-only).** Status checked against the scheduled-task records on 2026-12-10:
+
+| Date (ET) | Limb | Release | Scheduled task ID | Status |
 |---|---|---|---|---|
-| Wed 2026-11-25 11:00 | M1 | GDP Q3-26 second estimate | trig_01Q7AejmhC94uXTv8hW5FbVv | A revision can fire M1 (Q3 share < Q2) |
-| Fri 2026-12-04 11:00 | M2 | Employment Situation, Nov-26 | trig_01Rjyy9TwKPuxDQ3rhBXcFqA | Sep–Nov 3-mo avg vs 80.2 |
-| Thu 2026-12-10 14:30 | M3 | Z.1 Q3-26 | trig_017FVh8C5BXuDLAYjNgp7m8X | Z.1 out at 12:00; FRED updated ~1h later in Sep. Recompute the Q2 baseline on the new GDP vintage |
-| Wed 2026-12-23 11:00 | M1 | GDP Q3-26 third estimate | trig_01A3Ax2kxhaZuUuoPtg5jZLN | Compared with the Nov 25 read |
-| Thu 2027-01-28 11:00 | M1 | GDP Q4-26 advance | trig_01BYweykrXQ68g2Bu8VZRXnz | **Date not yet on the calendar** (usual late-Jan slot). The task confirms the date and reschedules itself if it is wrong |
+| Wed 2026-11-25 11:00 | M1 | GDP Q3-26 second estimate | trig_01Q7AejmhC94uXTv8hW5FbVv | **Ran** (fired once) → LE-2026-11-25-M1READ |
+| Fri 2026-12-04 11:00 | M2 | Employment Situation, Nov-26 | trig_01Rjyy9TwKPuxDQ3rhBXcFqA | **Disabled 2026-12-03** before it ran (DR-2026-12-03-GAPS-B D2). Read done on the Drive route: LE-2026-12-04-02 |
+| Thu 2026-12-10 14:30 | M3 | Z.1 Q3-26 | trig_017FVh8C5BXuDLAYjNgp7m8X | **Disabled 2026-12-03** before it ran (DR-2026-12-03-GAPS-B D2). Covered by the Drive route |
+| Wed 2026-12-23 11:00 | M1 | GDP Q3-26 third estimate | trig_01A3Ax2kxhaZuUuoPtg5jZLN | **Disabled 2026-12-01** (DR-2026-12-01-GAPS D4c). Covered by the Drive route |
+| Thu 2027-01-28 11:00 | M1 | GDP Q4-26 advance | trig_01BYweykrXQ68g2Bu8VZRXnz | **Disabled 2026-12-01** (DR-2026-12-01-GAPS D4c). Covered by the Drive route |
 
-**Not yet scheduled:** M2 for Dec-26 jobs (early Jan 2027) and M3 for Z.1 Q4-26 (~Mar 2027). Schedule them once they appear on the FRED calendar.
+The four disabled tasks are paused, not deleted. Do not re-enable them; doing so would write a duplicate Git read alongside the Drive one.
 
 ## 8. Open leads (added v0.2)
 
